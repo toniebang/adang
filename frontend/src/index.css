@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+
+    --font-roboto: "Roboto", sans-serif; 
+  --font-poppins: "Poppins", sans-serif; 
+  --font-righeteous: "Righteous", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  /* =========================
+     ADANG COUTURE BRAND COLORS
+     ========================= */
+
+  /* Primary Brand Colors */
+  --color-adang-zesty-green: #364516;
+  --color-adang-green-peel: #7A8339;
+  --color-adang-fruity-orange: #CF6D12;
+  --color-adang-sunlit-glow: #EFEDDF;
+  --color-adang-tangerine-shine: #B9B66D;
+
+  /* =========================
+     EXTENDED UI PALETTE
+     ========================= */
+
+  /* Dark tones */
+  --color-adang-black: #111111;
+  --color-adang-charcoal: #1F1F1F;
+  --color-adang-deep-olive: #2B3417;
+
+  /* Neutral backgrounds */
+  --color-adang-cream: #F7F4EC;
+  --color-adang-soft-beige: #E7E0D2;
+  --color-adang-light-sand: #D9D0BE;
+
+  /* Accent shades */
+  --color-adang-soft-orange: #E58A34;
+  --color-adang-golden-olive: #9D9A52;
+
+  /* Borders / subtle UI */
+  --color-adang-border: #D8D2C7;
+  --color-adang-muted: #A9A293;
+
+  /* Text colors */
+  --color-adang-text-primary: #1C1C1C;
+  --color-adang-text-secondary: #5B5B5B;
+  --color-adang-text-light: #EFEDDF;
+
+  /* =========================
+     SEMANTIC TOKENS
+     ========================= */
+
+  --color-background: var(--color-adang-sunlit-glow);
+  --color-foreground: var(--color-adang-text-primary);
+
+  --color-primary: var(--color-adang-zesty-green);
+  --color-primary-hover: var(--color-adang-deep-olive);
+
+  --color-secondary: var(--color-adang-fruity-orange);
+  --color-secondary-hover: var(--color-adang-soft-orange);
+
+  --color-accent: var(--color-adang-tangerine-shine);
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: var(--color-adang-text-primary);
+
+  --color-muted: var(--color-adang-soft-beige);
+  --color-muted-foreground: var(--color-adang-text-secondary);
+
+  --color-border: var(--color-adang-border);
+
+}
